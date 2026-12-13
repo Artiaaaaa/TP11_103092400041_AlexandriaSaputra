@@ -5,7 +5,6 @@
 | **Nama** | Alexandria Saputra |
 | **NIM** | 103092400041 |
 | **Mata Kuliah** | Pemrograman Web |
-| **Topik** | Laravel (MVC dan Session) |
 
 ---
 
